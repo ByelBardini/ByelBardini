@@ -10,13 +10,12 @@
   <img src="./assets/h-sobre-mim.svg" width="880" alt="Sobre mim" />
 </p>
 
-Sou **Desenvolvedor Full Stack**, Bacharel em Sistemas de Informação, de **Santa Catarina, Brasil**.
+Sou **Desenvolvedor um Full Stack**, Bacharel em Sistemas de Informação, de **Santa Catarina, Brasil**.
 
-- No dia a dia trabalho com **Node.js, React e MySQL**, usando tecnologia para resolver problemas e gargalos reais de operação
-- Fora do expediente toco a **[Evolutiva Sistemas](https://github.com/Evolutiva-Sistemas)**, um projeto próprio de sistemas de gestão para empresas, de RH a chamados e inventário de TI
-- Meus projetos pessoais mais recentes: o **[Lorkarium](https://github.com/ByelBardini/lorkarium)**, mesa virtual para RPG de mesa, e o **[Orleans em Dados](https://github.com/ByelBardini/orleans-em-dados)**, painel de dados públicos do município de Orleans/SC
-- Gosto de software estável e sem dívida técnica pra amanhã, e de código aberto quando faz sentido
-- Leciono cursos de JavaScript e Java na Unibave e escrevo no **[blog da Evolutiva](https://evolutivasistemas.com.br/blog)**
+- No dia a dia, trabalho com **Node.js, React e MySQL**, usando tecnologia para resolver problemas e gargalos reais de operação.
+- Fora do expediente toco a **[Evolutiva Sistemas](https://github.com/Evolutiva-Sistemas)**, um projeto próprio de sistemas de gestão para empresas.
+- Meus projetos pessoais mais recentes: o **[Lorkarium](https://github.com/ByelBardini/lorkarium)**, mesa virtual para RPG de mesa, e o **[Orleans em Dados](https://github.com/ByelBardini/orleans-em-dados)**, painel de dados públicos do município de Orleans/SC.
+- Acredito que conhecimento deve ser espalhado, leciono cursos voluntários de JavaScript e Java na Unibave e escrevo no **[blog da Evolutiva](https://evolutivasistemas.com.br/blog)**.
 - Quer trocar uma ideia? Os contatos estão no final da página
 
 <img src="./assets/divider.svg" width="880" alt="" />
@@ -55,17 +54,19 @@ Sou **Desenvolvedor Full Stack**, Bacharel em Sistemas de Informação, de **San
   <img src="./assets/h-projetos.svg" width="880" alt="Projetos em destaque" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/ByelBardini/lorkarium"><img src="./assets/card-lorkarium.svg" width="432" alt="Lorkarium" /></a>
-  <a href="https://github.com/ByelBardini/orleans-em-dados"><img src="./assets/card-orleans-em-dados.svg" width="432" alt="Orleans em Dados" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/ByelBardini/financial-control"><img src="./assets/card-financial-control.svg" width="432" alt="Financial Control" /></a>
-  <a href="https://github.com/ByelBardini/us-politicians-explorer"><img src="./assets/card-us-politicians-explorer.svg" width="432" alt="US Politicians Explorer" /></a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/ByelBardini/lorkarium"><img src="./assets/card-lorkarium.svg" width="100%" alt="Lorkarium" /></a></td>
+    <td width="50%"><a href="https://github.com/ByelBardini/orleans-em-dados"><img src="./assets/card-orleans-em-dados.svg" width="100%" alt="Orleans em Dados" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ByelBardini/financial-control"><img src="./assets/card-financial-control.svg" width="100%" alt="Financial Control" /></a></td>
+    <td width="50%"><a href="https://github.com/ByelBardini/us-politicians-explorer"><img src="./assets/card-us-politicians-explorer.svg" width="100%" alt="US Politicians Explorer" /></a></td>
+  </tr>
+</table>
 
 <p align="center">
-  No ar: <a href="https://www.lorkarium.com.br">lorkarium.com.br</a> · <a href="https://orleansemdados.com.br">orleansemdados.com.br</a>
+  No ar: <a href="https://www.lorkarium.com.br">lorkarium.com.br</a> - <a href="https://orleansemdados.com.br">orleansemdados.com.br</a>
 </p>
 
 <img src="./assets/divider.svg" width="880" alt="" />
@@ -75,10 +76,10 @@ Sou **Desenvolvedor Full Stack**, Bacharel em Sistemas de Informação, de **San
 </p>
 
 <p align="center">
-  <a href="mailto:gabryel.b.bardini@gmail.com"><img src="./assets/btn-email.svg" width="200" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/gabryelbardini/"><img src="./assets/btn-linkedin.svg" width="200" alt="LinkedIn" /></a>
-  <a href="https://github.com/ByelBardini"><img src="./assets/btn-github.svg" width="200" alt="GitHub" /></a>
-  <a href="https://evolutivasistemas.com.br"><img src="./assets/btn-evolutiva.svg" width="200" alt="Evolutiva Sistemas" /></a>
+  <a href="mailto:gabryel.b.bardini@gmail.com"><img src="./assets/btn-email.svg" width="190" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/gabryelbardini/"><img src="./assets/btn-linkedin.svg" width="190" alt="LinkedIn" /></a>
+  <a href="https://github.com/ByelBardini"><img src="./assets/btn-github.svg" width="190" alt="GitHub" /></a>
+  <a href="https://evolutivasistemas.com.br"><img src="./assets/btn-evolutiva.svg" width="190" alt="Evolutiva Sistemas" /></a>
 </p>
 
 <p align="center">
